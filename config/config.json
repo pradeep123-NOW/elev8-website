@@ -1,0 +1,15 @@
+{
+  "development": {
+      "username": "postgres",
+      "password": "pradeep#12z",
+      "database": "elev8_website",
+      "host": "localhost",
+      "port": "5432",
+      "dialect": "postgres",
+      "timezone": "+05:30",
+      "define": {
+          "timestamps": false
+      }
+  }
+}   
+
